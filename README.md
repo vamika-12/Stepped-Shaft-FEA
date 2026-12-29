@@ -9,8 +9,9 @@ This project focuses on the CAD modelling and finite element analysis of a stepp
 - Finite Element Analysis (FEA)
 
 ## Project Files
-- `stepped_shaft_fea.f3d` – Original Fusion 360 CAD model
-- `Stepped_Shaft_FEA_Report.pdf` – Detailed project report
+- `stepped_shaft_fea.f3d` – Original Fusion 360 CAD model.
+- `stepped_shaft.step` – STEP format 3D model.
+- [ANSYS FEA Project Report (PDF)](./Project-1%20FEA%20Report%20ANSYS%20-%20Updated%20%282%29.pdf) – Detailed analysis, results and mesh convergence study.
 
 ## Analysis Performed
 - Static structural analysis under axial tensile loading and torsional loading
